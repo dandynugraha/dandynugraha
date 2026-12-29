@@ -1,61 +1,77 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <img alt="Muhammad Dandy Nugraha, written as a peptide sequence and coloured by residue class" src="assets/header-light.svg" width="100%">
-</picture>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" width="100%" alt="Muhammad Dandy Nugraha, bioinformatics student at IPB University. The artwork is the backbone of rabbit muscle aldolase (PDB 6ALD)."></picture></p>
 
-<details>
-<summary><b>🇮🇩 Baca dalam Bahasa Indonesia</b></summary>
-<br>
+I'm a bioinformatics student at IPB University. Most of my coursework and projects so far have been about protein structures. I also make small websites for classes and campus events.
 
-Mahasiswa Bioinformatika di IPB University, Bogor. Sebagian besar waktu saya habis untuk dua hal: membaca data biologis dengan teliti (struktur protein, sekuen, fitur citra medis) dan membuat alat web kecil yang benar-benar dipakai orang di sekitar saya.
+<p>
+<a href="https://www.linkedin.com/in/mdandynugraha"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-linkedin-dark.png"><img src="assets/badge-linkedin-light.png" height="36" alt="LinkedIn"></picture></a>
+<a href="https://www.instagram.com/deedandy.n"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-instagram-dark.png"><img src="assets/badge-instagram-light.png" height="36" alt="Instagram"></picture></a>
+<a href="README.id.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/badge-id-dark.png"><img src="assets/badge-id-light.png" height="36" alt="Baca dalam Bahasa Indonesia"></picture></a>
+</p>
 
-**Sedang dikerjakan**
+## Research and coursework
 
-- **Bioinformatika struktural**: membaca file PDB dan FASTA, menyiapkan docking, mencari residu situs pengikatan
-- **Radiogenomik**: menghubungkan fitur radiomik MRI dengan ekspresi gen pada glioblastoma (Tri-U 2026)
-- **Machine learning biomedis**: deteksi sindrom Brugada dari EKG 12-lead dengan model yang bisa dijelaskan (IDSC 2026)
-- **Mengajar**: workshop docking molekuler tanpa ngoding untuk mahasiswa (Vecura Campus Friends 2026)
+<p><a href="https://dandynugraha.github.io/aldolase-carbinolamine-neb/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wide-aldolase-dark.png"><img src="assets/wide-aldolase-light.png" width="100%" alt="Aldolase, Lys229 attack: a rabbit, since the enzyme is rabbit muscle aldolase"></picture></a></p>
 
-**Proyek pilihan**
+A group project for BIF2212 with three classmates. We took a 95-atom cluster from the active site of rabbit muscle aldolase and ran GFN2-xTB NEB-TS in ORCA to model Lys229 attacking the substrate. In our model the proton transfer step has the higher barrier. The page shows each state in 3D. [Open the viewer](https://dandynugraha.github.io/aldolase-carbinolamine-neb/) · [Repository](https://github.com/dandynugraha/aldolase-carbinolamine-neb)
 
-| Proyek | Isi |
-|---|---|
-| [Tri-U 2026 · Glioblastoma](https://github.com/dandynugraha/tri-u-2026-glioblastoma-radiogenomics) | Radiomik MRI × ekspresi KDR/VEGFR-2 × struktur domain kinase. Nested CV, koreksi BH-FDR, PyMOL |
-| [IDSC 2026 · Brugada ECG](https://github.com/dandynugraha/IDSC2026) | HybridECGNet: gabungan 1D-CNN dan XGBoost, interpretasi dengan Grad-CAM dan SHAP |
-| [Bash untuk bioinformatika](https://github.com/dandynugraha/bash-bioinformatics-miniprojects) | 13 alat bash/awk untuk PDB dan FASTA: komposisi residu, GRAVY, grid box docking, situs pengikatan, N50 |
-| [Workshop docking Vecura](https://dandynugraha.github.io/vecura-workshop/) | Materi workshop docking molekuler tanpa ngoding |
-| [KIRA](https://github.com/dandynugraha/kiracube) | Rubik's Cube berisi kode Python yang dipindai lalu diselesaikan dalam 3D, sebagai media belajar ngoding |
+<p><a href="https://github.com/dandynugraha/tri-u-2026-glioblastoma-radiogenomics"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wide-triu-dark.png"><img src="assets/wide-triu-light.png" width="100%" alt="Glioblastoma MRI and KDR: a brain with a tumour"></picture></a></p>
 
-**Alat yang dipakai**: Bash · awk · Python (pandas, scikit-learn, statsmodels, PyRadiomics) · PyMOL · AutoDock Vina · conda · JavaScript / TypeScript · HTML/CSS
+My poster for the 32nd Tri-U symposium, with Wisnu Ananta Kusuma. I looked at whether MRI radiomic features relate to KDR expression in 91 glioblastoma patients. A few features passed FDR correction, but under nested cross-validation the classifier did no better than chance (AUC 0.50). The repository has the notebook, tables and figures.
 
-**Kontak**: [LinkedIn](https://www.linkedin.com/in/mdandynugraha) · [Instagram](https://www.instagram.com/deedandy.n)
+<p><a href="https://dandynugraha.github.io/vecura-workshop/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/wide-vecura-dark.png"><img src="assets/wide-vecura-light.png" width="100%" alt="Docking without code: Vecura stickers"></picture></a></p>
 
-<sub>Banner di atas adalah nama saya yang dibaca sebagai peptida (U = selenosistein), diwarnai sesuai kelas residu, dengan hidropati Kyte–Doolittle di bawahnya.</sub>
+Slides and step-by-step material for a molecular docking session at Vecura Campus Friends 2026, for students with no coding background.
 
-<br>
-</details>
+## Other repositories
 
-Bioinformatics undergraduate at IPB University, Bogor. I spend most of my time on two things: reading biological data closely (protein structures, sequences, medical-imaging features) and building small web tools that the people around me actually use.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/dandynugraha/bash-bioinformatics-miniprojects"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-bash-dark.png"><img src="assets/repo-bash-light.png" width="100%" alt="Bash for PDB/FASTA"></picture></a>
+<p>Thirteen Bash and awk scripts from my programming practicum, for PDB and FASTA files: residue counts, GRAVY, cleaning, Vina grid boxes and binding-site residues.</p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-bash-dark.png"><img src="assets/tile-bash-light.png" height="16" alt=""></picture>&nbsp;Bash &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-linux-dark.png"><img src="assets/tile-linux-light.png" height="16" alt=""></picture>&nbsp;awk</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/dandynugraha/IDSC2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-idsc-dark.png"><img src="assets/repo-idsc-light.png" width="100%" alt="Brugada ECG"></picture></a>
+<p>My entry for IDSC 2026: classifying Brugada syndrome from 356 twelve-lead ECGs with a 1D-CNN and XGBoost, with Grad-CAM and SHAP plots.</p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-python-dark.png"><img src="assets/tile-python-light.png" height="16" alt=""></picture>&nbsp;Python &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-sklearn-dark.png"><img src="assets/tile-sklearn-light.png" height="16" alt=""></picture>&nbsp;scikit-learn</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://dandynugraha.github.io/kiracube/model/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-kira-dark.png"><img src="assets/repo-kira-light.png" width="100%" alt="KIRA cube"></picture></a>
+<p>A Rubik's Cube with Python code on its faces, and a web app that scans the cube, shows the solution in 3D and explains the code. <a href="https://dandynugraha.github.io/kiracube/model/">Rotate the 3D model</a>.</p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-nextjs-dark.png"><img src="assets/tile-nextjs-light.png" height="16" alt=""></picture>&nbsp;Next.js &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-threejs-dark.png"><img src="assets/tile-threejs-light.png" height="16" alt=""></picture>&nbsp;Three.js &nbsp; <picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-supabase-dark.png"><img src="assets/tile-supabase-light.png" height="16" alt=""></picture>&nbsp;Supabase</p>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/dandynugraha/ppt-triu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/repo-triu-deck-dark.png"><img src="assets/repo-triu-deck-light.png" width="100%" alt="Tri-U talk deck"></picture></a>
+<p>The scroll-through web deck I presented at Tri-U 2026. It opens in any browser, so no slides file is needed. <a href="https://dandynugraha.github.io/ppt-triu/">Open it</a>.</p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-javascript-dark.png"><img src="assets/tile-javascript-light.png" height="16" alt=""></picture>&nbsp;JavaScript</p>
+</td>
+</tr>
+</table>
 
-### Currently working on
+Smaller things: the [Komunitas Prestasi IPB](https://github.com/dandynugraha/komprestasi-ipb) site, a [calculus puzzle](https://github.com/dandynugraha/puzzle-kalku), a [statistics game](https://github.com/dandynugraha/game-statistika-7) and a few class presentation pages. [All repositories](https://github.com/dandynugraha?tab=repositories)
 
-- **Structural bioinformatics**: parsing PDB and FASTA files, preparing docking runs, finding binding-site residues
-- **Radiogenomics**: linking MRI radiomic features to gene expression in glioblastoma (Tri-U 2026)
-- **Biomedical machine learning**: detecting Brugada syndrome from 12-lead ECGs with interpretable models (IDSC 2026)
-- **Teaching**: a no-code molecular docking workshop for students (Vecura Campus Friends 2026)
+## Tools I use
 
-### Selected work
-
-| Project | What it is |
-|---|---|
-| [Tri-U 2026 · Glioblastoma](https://github.com/dandynugraha/tri-u-2026-glioblastoma-radiogenomics) | MRI radiomics × KDR/VEGFR-2 expression × kinase-domain structure. Nested CV, BH-FDR correction, PyMOL |
-| [IDSC 2026 · Brugada ECG](https://github.com/dandynugraha/IDSC2026) | HybridECGNet: 1D-CNN and XGBoost fusion, explained with Grad-CAM and SHAP |
-| [Bash for bioinformatics](https://github.com/dandynugraha/bash-bioinformatics-miniprojects) | 13 bash/awk tools for PDB and FASTA: residue composition, GRAVY, docking grid boxes, binding sites, N50 |
-| [Vecura docking workshop](https://dandynugraha.github.io/vecura-workshop/) | Course material for a no-code molecular docking workshop |
-| [KIRA](https://github.com/dandynugraha/kiracube) | Scan a Rubik's Cube printed with Python code, solve it in 3D, learn the code on the way |
-
-**Toolbox**: Bash · awk · Python (pandas, scikit-learn, statsmodels, PyRadiomics) · PyMOL · AutoDock Vina · conda · JavaScript / TypeScript · HTML/CSS
-
-**Elsewhere**: [LinkedIn](https://www.linkedin.com/in/mdandynugraha) · [Instagram](https://www.instagram.com/deedandy.n)
-
-<sub>The banner is my name read as a peptide (U = selenocysteine), coloured by residue class, with Kyte–Doolittle hydropathy underneath.</sub>
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-python-dark.png"><img src="assets/tile-python-light.png" width="54" alt="Python" title="Python"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-bash-dark.png"><img src="assets/tile-bash-light.png" width="54" alt="Bash" title="Bash"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-linux-dark.png"><img src="assets/tile-linux-light.png" width="54" alt="Linux" title="Linux"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-conda-dark.png"><img src="assets/tile-conda-light.png" width="54" alt="conda" title="conda"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-jupyter-dark.png"><img src="assets/tile-jupyter-light.png" width="54" alt="Jupyter" title="Jupyter"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-pandas-dark.png"><img src="assets/tile-pandas-light.png" width="54" alt="pandas" title="pandas"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-numpy-dark.png"><img src="assets/tile-numpy-light.png" width="54" alt="NumPy" title="NumPy"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-sklearn-dark.png"><img src="assets/tile-sklearn-light.png" width="54" alt="scikit-learn" title="scikit-learn"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-pymol-dark.png"><img src="assets/tile-pymol-light.png" width="54" alt="PyMOL" title="PyMOL"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-chimerax-dark.png"><img src="assets/tile-chimerax-light.png" width="54" alt="ChimeraX" title="ChimeraX"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-vina-dark.png"><img src="assets/tile-vina-light.png" width="54" alt="AutoDock Vina" title="AutoDock Vina"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-orca-dark.png"><img src="assets/tile-orca-light.png" width="54" alt="ORCA" title="ORCA"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-javascript-dark.png"><img src="assets/tile-javascript-light.png" width="54" alt="JavaScript" title="JavaScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-typescript-dark.png"><img src="assets/tile-typescript-light.png" width="54" alt="TypeScript" title="TypeScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-react-dark.png"><img src="assets/tile-react-light.png" width="54" alt="React" title="React"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-nextjs-dark.png"><img src="assets/tile-nextjs-light.png" width="54" alt="Next.js" title="Next.js"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-supabase-dark.png"><img src="assets/tile-supabase-light.png" width="54" alt="Supabase" title="Supabase"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-git-dark.png"><img src="assets/tile-git-light.png" width="54" alt="Git" title="Git"></picture>
+</p>
