@@ -44,8 +44,8 @@ Slide dan materi langkah demi langkah untuk sesi molecular docking di Vecura Cam
 <p><img src="img/icon-nextdotjs.svg" height="16" alt="">&nbsp;Next.js &nbsp; <img src="img/icon-threedotjs.svg" height="16" alt="">&nbsp;Three.js &nbsp; <img src="img/icon-supabase.svg" height="16" alt="">&nbsp;Supabase</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/dandynugraha/ppt-triu"><picture><source media="(prefers-color-scheme: dark)" srcset="img/repo-triu-deck-dark.png"><img src="img/repo-triu-deck-light.png" width="100%" alt="Tri-U talk deck"></picture></a>
-<p>Presentasi web yang saya bawakan di Tri-U 2026. Bisa dibuka di browser apa saja tanpa file slide. <a href="https://dandynugraha.github.io/ppt-triu/">Buka</a>.</p>
+<a href="https://dandynugraha.github.io/ppt-triu/web/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/repo-triu-deck-dark.png"><img src="img/repo-triu-deck-light.png" width="100%" alt="Tri-U talk deck"></picture></a>
+<p>Presentasi web yang saya bawakan di Tri-U 2026. Bisa dibuka di browser apa saja tanpa file slide. <a href="https://dandynugraha.github.io/ppt-triu/web/">Buka</a>.</p>
 <p><img src="img/icon-javascript.svg" height="16" alt="">&nbsp;JavaScript</p>
 </td>
 </tr>

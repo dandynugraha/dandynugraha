@@ -44,8 +44,8 @@ Slides and step-by-step material for a molecular docking session at Vecura Campu
 <p><img src="img/icon-nextdotjs.svg" height="16" alt="">&nbsp;Next.js &nbsp; <img src="img/icon-threedotjs.svg" height="16" alt="">&nbsp;Three.js &nbsp; <img src="img/icon-supabase.svg" height="16" alt="">&nbsp;Supabase</p>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/dandynugraha/ppt-triu"><picture><source media="(prefers-color-scheme: dark)" srcset="img/repo-triu-deck-dark.png"><img src="img/repo-triu-deck-light.png" width="100%" alt="Tri-U talk deck"></picture></a>
-<p>The scroll-through web deck I presented at Tri-U 2026. It opens in any browser, so no slides file is needed. <a href="https://dandynugraha.github.io/ppt-triu/">Open it</a>.</p>
+<a href="https://dandynugraha.github.io/ppt-triu/web/"><picture><source media="(prefers-color-scheme: dark)" srcset="img/repo-triu-deck-dark.png"><img src="img/repo-triu-deck-light.png" width="100%" alt="Tri-U talk deck"></picture></a>
+<p>The scroll-through web deck I presented at Tri-U 2026. It opens in any browser, so no slides file is needed. <a href="https://dandynugraha.github.io/ppt-triu/web/">Open it</a>.</p>
 <p><img src="img/icon-javascript.svg" height="16" alt="">&nbsp;JavaScript</p>
 </td>
 </tr>
